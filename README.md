@@ -15,3 +15,5 @@ independently verify facets of the system.
 **Primes are the "1-Value Resonators" of the UBP lattice — the simplest, most
 stable, most symmetric objects that never collapse under division. Everything
 else has "expensive decimals.**
+
+**Main documentation:** [https://github.com/DigitalEuan/primes/blob/main/universal_binary_principle_prime_number_system.pdf]

@@ -17,3 +17,4 @@ stable, most symmetric objects that never collapse under division. Everything
 else has "expensive decimals.**
 
 **Main documentation:** [https://github.com/DigitalEuan/primes/blob/main/universal_binary_principle_prime_number_system.pdf]
+**Geometric Language Machine (GLM) used in this study:** [https://ubp-code-link.base44.app/]
